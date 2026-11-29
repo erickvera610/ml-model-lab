@@ -75,6 +75,18 @@ English post published and visually verified: https://www.linkedin.com/feed/upda
 
 Next scheduled execution: November 22, 2026 at 19:00 America/Indianapolis; following hour 15:00.
 
+## 2026-11-25 implementation / 2026-11-28 completion — ML Model Lab
+
+Completed the pending input-contract improvement in ONE project. Implementation was published November 25 (commit 7c4eae63184c900628528555753f368a3baf8177); that execution had not recorded completion or published the LinkedIn advance. Re-read code from a fresh clone, reran all validations and completed LinkedIn on November 28.
+
+Fixed Python inference accepting numeric strings and boolean pixels through NumPy coercion while JavaScript rejected them. Added original-type checks, three regression-test methods, HTTP invalid-type cases, audit_input_contract.py, raw evidence and INPUT_CONTRACT.md. Seven shared fixtures now have identical acceptance behavior. All 16 archived example predictions retained; winning-class probabilities match to 10 decimal places in tests. All 23 Python tests and three JavaScript suites passed again. Model weights unchanged; no accuracy or production-readiness claim.
+
+Public report: https://github.com/erickvera610/ml-model-lab/blob/main/INPUT_CONTRACT.md
+Reconfirmed five projects, reviewed profile activity to avoid duplicate posting, updated ML Model Lab description and verified save.
+English advance published and visually verified: https://www.linkedin.com/feed/update/urn:li:share:7532594403174100992/
+
+Next scheduled execution: December 1, 2026 at 15:00 America/Indianapolis (November 28 scheduled hour 19:00); following hour 09:00.
+
 ## Next turn
 
-Resume rotation with ML Model Lab for a new substantive improvement, reviewing its latest code and posts first. Research Search now has a functional, evaluated GenAI component; a separate GenAI repository was not created. Further GenAI evaluation should eventually use independent questions and assess source support, incomplete answers, unsupported questions and adversarial inputs. Do not repeat the eight-case development result as a general accuracy benchmark.
+Research Search: improve independent GenAI evaluation or source-support checks based on actual current code; avoid repeating the eight development questions as a general benchmark. Then continue Road Vision Lab, Media Content Lab and Consulting Demand Lab. Research Search has a real local FLAN-T5 GenAI component; no separate repository has been created.
