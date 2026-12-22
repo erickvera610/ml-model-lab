@@ -1,0 +1,295 @@
+{
+  "project": "ml-model-lab",
+  "date_utc": "2026-12-22",
+  "executed_at_utc": "2026-12-22T19:23:40.791695+00:00",
+  "data_kind": "fictional/synthetic",
+  "execution_method": "Python script",
+  "seed": 20261222,
+  "input": {
+    "threshold": 0.495,
+    "seed": 20261222,
+    "mode": "evaluate"
+  },
+  "output": {
+    "metrics": {
+      "accuracy": 0.77,
+      "precision": 0.7272727272727273,
+      "recall": 0.9056603773584906,
+      "confusion_matrix": {
+        "TP": 48,
+        "TN": 29,
+        "FP": 18,
+        "FN": 5
+      },
+      "f1": 0.8067226890756303,
+      "roc_auc": 0.8972300281011641,
+      "brier_score": 0.13118947208458745
+    },
+    "baseline_accuracy": 0.47,
+    "selected_threshold": 0.25,
+    "threshold_selection": [
+      {
+        "threshold": 0.05,
+        "validation_f1": 0.7445255474452553
+      },
+      {
+        "threshold": 0.1,
+        "validation_f1": 0.7968749999999999
+      },
+      {
+        "threshold": 0.15,
+        "validation_f1": 0.819672131147541
+      },
+      {
+        "threshold": 0.2,
+        "validation_f1": 0.8305084745762712
+      },
+      {
+        "threshold": 0.25,
+        "validation_f1": 0.8347826086956522
+      },
+      {
+        "threshold": 0.3,
+        "validation_f1": 0.8245614035087719
+      },
+      {
+        "threshold": 0.35,
+        "validation_f1": 0.8214285714285715
+      },
+      {
+        "threshold": 0.4,
+        "validation_f1": 0.8
+      },
+      {
+        "threshold": 0.45,
+        "validation_f1": 0.8148148148148148
+      },
+      {
+        "threshold": 0.5,
+        "validation_f1": 0.8155339805825242
+      },
+      {
+        "threshold": 0.55,
+        "validation_f1": 0.8282828282828283
+      },
+      {
+        "threshold": 0.6,
+        "validation_f1": 0.8041237113402062
+      },
+      {
+        "threshold": 0.65,
+        "validation_f1": 0.8085106382978723
+      },
+      {
+        "threshold": 0.7,
+        "validation_f1": 0.8043478260869567
+      },
+      {
+        "threshold": 0.75,
+        "validation_f1": 0.7999999999999999
+      },
+      {
+        "threshold": 0.8,
+        "validation_f1": 0.7294117647058823
+      },
+      {
+        "threshold": 0.85,
+        "validation_f1": 0.6829268292682926
+      },
+      {
+        "threshold": 0.9,
+        "validation_f1": 0.6829268292682926
+      },
+      {
+        "threshold": 0.95,
+        "validation_f1": 0.5352112676056338
+      }
+    ],
+    "train_samples": 300,
+    "validation_samples": 100,
+    "test_samples": 100,
+    "training_loss": [
+      0.6931471805599467,
+      0.4739685827573456,
+      0.42109181196718837,
+      0.3994900397232388,
+      0.3883777298632212,
+      0.3819205896003864,
+      0.3778778680996487,
+      0.3752168494301581,
+      0.3734015787739369,
+      0.3721297984915101,
+      0.3712202926872457,
+      0.3705592208434893,
+      0.37007239808295495,
+      0.3697100391577699,
+      0.36943792230941774,
+      0.3692320525809729,
+      0.3690753241497409,
+      0.3689553704185154,
+      0.36886314388662067,
+      0.36879195753005967
+    ],
+    "weights": [
+      0.1536928859724416,
+      1.8981730160815427,
+      -1.4628223678583228
+    ],
+    "calibration": [
+      {
+        "range": [
+          0.0,
+          0.2
+        ],
+        "count": 33,
+        "mean_probability": 0.08805059592791385,
+        "observed_positive_rate": 0.15151515151515152
+      },
+      {
+        "range": [
+          0.2,
+          0.4
+        ],
+        "count": 14,
+        "mean_probability": 0.2927624713319787,
+        "observed_positive_rate": 0.2857142857142857
+      },
+      {
+        "range": [
+          0.4,
+          0.6
+        ],
+        "count": 7,
+        "mean_probability": 0.4791788690266469,
+        "observed_positive_rate": 0.5714285714285714
+      },
+      {
+        "range": [
+          0.6,
+          0.8
+        ],
+        "count": 13,
+        "mean_probability": 0.7455943571356639,
+        "observed_positive_rate": 0.7692307692307693
+      },
+      {
+        "range": [
+          0.8,
+          1.0
+        ],
+        "count": 33,
+        "mean_probability": 0.9300823615626349,
+        "observed_positive_rate": 0.9090909090909091
+      }
+    ],
+    "roc_curve": [
+      {
+        "threshold": 0,
+        "tpr": 1.0,
+        "fpr": 1.0
+      },
+      {
+        "threshold": 0.05,
+        "tpr": 1.0,
+        "fpr": 0.7872340425531915
+      },
+      {
+        "threshold": 0.1,
+        "tpr": 0.9622641509433962,
+        "fpr": 0.5531914893617021
+      },
+      {
+        "threshold": 0.15,
+        "tpr": 0.9433962264150944,
+        "fpr": 0.5106382978723404
+      },
+      {
+        "threshold": 0.2,
+        "tpr": 0.9056603773584906,
+        "fpr": 0.40425531914893614
+      },
+      {
+        "threshold": 0.25,
+        "tpr": 0.9056603773584906,
+        "fpr": 0.3829787234042553
+      },
+      {
+        "threshold": 0.3,
+        "tpr": 0.8867924528301887,
+        "fpr": 0.23404255319148937
+      },
+      {
+        "threshold": 0.35,
+        "tpr": 0.8679245283018868,
+        "fpr": 0.2127659574468085
+      },
+      {
+        "threshold": 0.4,
+        "tpr": 0.8301886792452831,
+        "fpr": 0.19148936170212766
+      },
+      {
+        "threshold": 0.45,
+        "tpr": 0.7924528301886793,
+        "fpr": 0.1702127659574468
+      },
+      {
+        "threshold": 0.5,
+        "tpr": 0.7924528301886793,
+        "fpr": 0.14893617021276595
+      },
+      {
+        "threshold": 0.55,
+        "tpr": 0.7547169811320755,
+        "fpr": 0.14893617021276595
+      },
+      {
+        "threshold": 0.6,
+        "tpr": 0.7547169811320755,
+        "fpr": 0.1276595744680851
+      },
+      {
+        "threshold": 0.65,
+        "tpr": 0.7358490566037735,
+        "fpr": 0.10638297872340426
+      },
+      {
+        "threshold": 0.7,
+        "tpr": 0.7169811320754716,
+        "fpr": 0.10638297872340426
+      },
+      {
+        "threshold": 0.75,
+        "tpr": 0.7169811320754716,
+        "fpr": 0.0851063829787234
+      },
+      {
+        "threshold": 0.8,
+        "tpr": 0.5660377358490566,
+        "fpr": 0.06382978723404255
+      },
+      {
+        "threshold": 0.85,
+        "tpr": 0.5094339622641509,
+        "fpr": 0.0425531914893617
+      },
+      {
+        "threshold": 0.9,
+        "tpr": 0.41509433962264153,
+        "fpr": 0.02127659574468085
+      },
+      {
+        "threshold": 0.95,
+        "tpr": 0.32075471698113206,
+        "fpr": 0.0
+      },
+      {
+        "threshold": 1,
+        "tpr": 0.0,
+        "fpr": 0.0
+      }
+    ],
+    "note": "Synthetic binary labels. Threshold chosen on validation F1; test held out. Calibration bins are descriptive; no real-world accuracy claim."
+  },
+  "completed": true
+}
